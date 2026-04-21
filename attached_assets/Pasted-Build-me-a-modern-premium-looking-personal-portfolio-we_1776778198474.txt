@@ -1,0 +1,132 @@
+Build me a modern, premium-looking personal portfolio website that feels impressive from the very first screen and showcases strong front-end skills.
+
+About me:
+- My name is Kim Andersson
+- I am an Online Marketing / Performance Marketing professional with a background in Front-End Development
+- I have worked with SEO, A/B testing, CRO, content, automation, performance marketing, and product/platform improvements
+- I also have a Bachelor’s degree in Computer Science
+- I want the site to position me as someone who combines marketing, product thinking, automation, data understanding, and front-end execution
+- The site should make recruiters or hiring managers think: “This person can actually build, not just talk”
+
+Main goal:
+Create a portfolio site that looks polished, high-end, interactive, and memorable, without feeling overdesigned or messy. It should feel like a strong mix of product designer, front-end developer, and digital growth specialist.
+
+Style direction:
+- Visually premium and modern
+- Dark theme with elegant contrast
+- Clean typography
+- Strong spacing and layout discipline
+- Subtle animations and microinteractions
+- Sleek hover states
+- Smooth scrolling
+- Tasteful motion, not too flashy
+- The design should feel custom, not like a generic template
+- Mobile-first but equally strong on desktop
+- It should look like someone with real front-end taste built it
+
+Tech:
+- Use React
+- Use Tailwind CSS
+- Use Framer Motion for animations
+- Use a clean component structure
+- Make it easy to later edit text/content
+- Keep code organized and reusable
+- Make the site production-quality
+
+Site structure:
+1. Hero section
+- Big first impression
+- Strong headline that positions me as someone at the intersection of marketing, front-end, experimentation, and digital growth
+- Short supporting intro
+- Clear CTA buttons like “View Projects” and “Contact Me”
+- Include subtle animated visual elements in the hero that show front-end skill
+
+2. About section
+- Short but sharp personal/professional summary
+- Explain that I combine marketing strategy, experimentation, automation, and front-end understanding
+- Show key strengths in a visually appealing way
+
+3. Skills / Expertise section
+- Present skills in a more unique way than plain progress bars
+- Group into areas like:
+  - Front-End
+  - Performance Marketing
+  - SEO / CRO / A/B Testing
+  - Automation / Systems Thinking
+  - Analytics / Data / Product Thinking
+- Make this section visually engaging and interactive
+
+4. Featured Projects section
+Create stylish project cards that look premium and interactive.
+Include example project categories such as:
+- Conversion optimization / A/B testing work
+- Marketing automation systems
+- SEO / content operations improvements
+- Reporting / workflow simplification
+- Front-end or app concepts
+Each project card should have:
+- Title
+- Short summary
+- Tags / stack / skills used
+- Hover effect
+- Expandable details or modal
+- Space for metrics or business impact
+
+5. “How I Work” section
+- Showcase my approach:
+  - Understand the problem
+  - Simplify the experience
+  - Build scalable solutions
+  - Measure impact
+- Make this section visually more interesting than plain text
+
+6. App / Product showcase section
+- Include a section that makes it clear I can also think in products and apps, not only campaigns
+- This can include concept cards or mock case studies
+- Make this section feel modern and impressive
+
+7. Contact section
+- Clean and elegant
+- Include LinkedIn, email, and CTA for recruiters/hiring managers
+- Make it feel polished, not like an afterthought
+
+Important design goals:
+- The first 5 seconds should create a “wow, this looks good” reaction
+- Show front-end skill through polish, interactions, layout, and details
+- Avoid cheesy gradients everywhere or overly generic portfolio clichés
+- Avoid looking like a basic bootstrap/template portfolio
+- Prioritize elegance, motion, hierarchy, and premium feel
+- The site should feel like a personal brand site for someone senior and versatile
+
+Extra features to make it more impressive:
+- Animated section reveals
+- Mouse-reactive or subtle parallax effects where tasteful
+- Sticky nav with active section highlighting
+- Beautiful project hover interactions
+- Smooth transitions
+- Optional dark glassmorphism accents if used tastefully
+- Nice loading state
+- Responsive and accessible
+
+Content tone:
+- Confident
+- Smart
+- Modern
+- Clear
+- Professional
+- Not arrogant
+- Not buzzword-heavy
+
+Please generate:
+1. The full React app
+2. Well-structured components
+3. Placeholder content based on my profile
+4. A strong visual design system
+5. Clean responsive layout
+6. Impressive animations and interactions
+7. A polished final result that feels portfolio-worthy immediately
+
+Also include:
+- A reusable data structure for projects and skills
+- Easy-to-edit content sections
+- Comments in code where helpful

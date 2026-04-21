@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "MZzdHydpbHYtjxAuw1v3g"
+uri = "file://artifacts/portfolio/public/images/project-checkout.png"
+type = "image"
+title = "Checkout Flow Optimization abstract UI"
+
+[[generated]]
+id = "dvbU7URN9zyWVsszjHA6K"
+uri = "file://artifacts/portfolio/public/images/project-automation.png"
+type = "image"
+title = "Marketing Automation pipeline UI"
+
+[[generated]]
+id = "yGDh5eNDOBzDKUHCtDZMF"
+uri = "file://artifacts/portfolio/public/images/project-seo.png"
+type = "image"
+title = "SEO Analytics dashboard UI"
+
+[[generated]]
+id = "iQnlii6BGSu0MYCvQ1agh"
+uri = "file://artifacts/portfolio/public/images/project-dashboard.png"
+type = "image"
+title = "Unified Analytics dashboard UI"
