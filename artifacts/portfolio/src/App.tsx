@@ -1,79 +1,65 @@
 import React, { useEffect, useState } from "react";
-import { Navbar } from "./components/Navbar";
-import { Hero } from "./components/Hero";
-import { Skills } from "./components/Skills";
-import { Projects } from "./components/Projects";
-import { Contact } from "./components/Contact";
 import { motion, AnimatePresence } from "framer-motion";
+import { VersionA } from "./components/VersionA";
+import { VersionB } from "./components/VersionB";
+import { VersionToggle } from "./components/VersionToggle";
+
+type Version = "A" | "B";
+const STORAGE_KEY = "portfolio.version";
 
 function App() {
   const [loading, setLoading] = useState(true);
+  const [version, setVersion] = useState<Version>(() => {
+    if (typeof window === "undefined") return "A";
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    return saved === "B" ? "B" : "A";
+  });
 
   useEffect(() => {
-    // Add dark class to body
     document.documentElement.classList.add("dark");
-    
-    // Simulate initial loading
-    const timer = setTimeout(() => {
-      setLoading(false);
-    }, 1200);
-    return () => clearTimeout(timer);
+    const t = setTimeout(() => setLoading(false), 1100);
+    return () => clearTimeout(t);
   }, []);
+
+  useEffect(() => {
+    window.localStorage.setItem(STORAGE_KEY, version);
+    // Scroll to top on version change for a clean transition
+    window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+  }, [version]);
 
   return (
     <>
       <AnimatePresence>
         {loading && (
-          <motion.div 
+          <motion.div
             initial={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.5, ease: "easeInOut" }}
-            className="fixed inset-0 z-50 bg-background flex flex-col items-center justify-center"
+            className="fixed inset-0 z-[100] bg-background flex flex-col items-center justify-center"
           >
-            <div className="w-12 h-12 border-t-2 border-primary rounded-full animate-spin"></div>
-            <div className="mt-4 font-mono text-xs text-muted-foreground uppercase tracking-widest">Initializing</div>
+            <div className="w-12 h-12 border-t-2 border-primary rounded-full animate-spin" />
+            <div className="mt-4 font-mono text-xs text-muted-foreground uppercase tracking-widest">
+              Initializing
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
 
       <div className="noise-overlay" />
-      
-      <div className="min-h-screen bg-background text-foreground selection:bg-primary/30 selection:text-primary-foreground">
-        <Navbar />
-        <main>
-          <Hero />
-          <section id="about" className="py-32 container mx-auto px-6 lg:px-12 max-w-6xl">
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.7 }}
-              className="max-w-3xl"
-            >
-              <h2 className="text-3xl md:text-4xl font-bold mb-6">Not your average marketer. Not your average developer.</h2>
-              <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
-                <p>
-                  Most marketers don't know how the browser renders the DOM. Most developers don't know how to optimize a customer acquisition cost (CAC) model. I do both.
-                </p>
-                <p>
-                  With a Bachelor's in Computer Science and years spent deep in the trenches of performance marketing, I understand the entire stack of a digital business. From writing the SQL queries that define our metrics, to architecting the programmatic SEO infrastructure, to building the pixel-perfect React components the user interacts with.
-                </p>
-                <p>
-                  I don't just talk about "growth hacks" — I write the code that implements them, measure the statistical significance, and scale the winners.
-                </p>
-              </div>
-            </motion.div>
-          </section>
-          
-          <Skills />
-          <Projects />
-          <Contact />
-        </main>
 
-        <footer className="py-8 text-center text-sm text-muted-foreground border-t border-border">
-          <p>© {new Date().getFullYear()} Kim Andersson. Crafted with precision.</p>
-        </footer>
-      </div>
+      <VersionToggle version={version} onChange={setVersion} />
+
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={version}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+        >
+          {version === "A" ? <VersionA /> : <VersionB />}
+        </motion.div>
+      </AnimatePresence>
     </>
   );
 }
