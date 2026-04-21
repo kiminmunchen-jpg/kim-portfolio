@@ -8,7 +8,7 @@ import {
   AnimatePresence,
 } from "framer-motion";
 import { ArrowUpRight, Plus, Minus } from "lucide-react";
-import kimCartoon from "../assets/kim-cartoon.png";
+import kimCartoon from "../assets/kim-portrait.png";
 import { projects } from "../data/projects";
 import { skillsData } from "../data/skills";
 
