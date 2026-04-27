@@ -196,7 +196,7 @@ function BNav({ active }: { active: string }) {
 
   return (
     <header
-      className="fixed top-0 inset-x-0 z-50 hidden md:block pointer-events-none"
+      className="fixed top-0 inset-x-0 z-50 hidden xl:block pointer-events-none"
       style={{
         opacity: visible ? 1 : 0,
         transform: visible ? "translateY(0)" : "translateY(-16px)",
@@ -253,7 +253,7 @@ function BHero() {
     <section
       id="b-intro"
       ref={ref}
-      className="relative hidden min-h-[100dvh] items-end overflow-hidden pt-24 pb-20 md:flex"
+      className="relative hidden min-h-[100dvh] items-end overflow-hidden pt-24 pb-20 xl:flex"
       onMouseMove={(e) => {
         const r = e.currentTarget.getBoundingClientRect();
         mx.set(((e.clientX - r.left) / r.width) * 100);
@@ -412,7 +412,7 @@ function BTicker() {
   return (
     <div
       id="b-ticker"
-      className="hidden md:block border-y py-5 overflow-hidden"
+      className="hidden xl:block border-y py-5 overflow-hidden"
       style={{ borderColor: "rgba(244,237,226,0.08)", background: "rgba(244,237,226,0.02)" }}
     >
       <motion.div
@@ -446,7 +446,7 @@ function DesktopFixedTicker({ visible }: { visible: boolean }) {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: "100%" }}
           transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
-          className="fixed inset-x-0 bottom-0 z-[58] hidden md:block border-t py-2.5 overflow-hidden"
+          className="fixed inset-x-0 bottom-0 z-[58] hidden xl:block border-t py-2.5 overflow-hidden"
           style={{
             borderColor: "rgba(244,237,226,0.1)",
             background: INK,
@@ -490,7 +490,7 @@ function BPortrait() {
       ref={ref as any}
       className="relative py-32 md:py-44 overflow-hidden"
     >
-      <div className="mx-auto max-w-7xl px-6 lg:px-12 grid md:grid-cols-12 gap-12 items-center">
+      <div className="mx-auto max-w-7xl px-6 md:px-8 lg:px-12 grid md:grid-cols-12 gap-12 items-center">
         <motion.div
           style={{ y }}
           className="md:col-span-5 relative"
@@ -575,7 +575,7 @@ function BPortrait() {
 function BCraft() {
   return (
     <section id="b-craft" className="relative py-32 md:py-44">
-      <div className="mx-auto max-w-7xl px-6 lg:px-12">
+      <div className="mx-auto max-w-7xl px-6 md:px-8 lg:px-12">
         <div className="text-[10px] uppercase tracking-[0.4em] mb-6 flex items-center gap-3" style={{ color: "rgba(244,237,226,0.5)" }}>
           <span className="font-mono" style={{ color: ACCENT }}>03</span>
           <span className="w-8 h-px" style={{ background: ACCENT }} />
@@ -671,7 +671,7 @@ function CraftRow({ group, index }: { group: any; index: number }) {
 function BWork() {
   return (
     <section id="b-work" className="relative py-32 md:py-44">
-      <div className="mx-auto max-w-7xl px-6 lg:px-12">
+      <div className="mx-auto max-w-7xl px-6 md:px-8 lg:px-12">
         <div className="flex items-end justify-between mb-16 gap-6 flex-wrap">
           <div>
             <div className="text-[10px] uppercase tracking-[0.4em] mb-6 flex items-center gap-3" style={{ color: "rgba(244,237,226,0.5)" }}>
@@ -702,7 +702,7 @@ function BWork() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.65, delay: i * 0.08 }}
-              className="group overflow-hidden rounded-[2px] border"
+              className="group min-w-0 overflow-hidden rounded-[2px] border"
               style={{
                 background:
                   "linear-gradient(180deg, rgba(244,237,226,0.055), rgba(244,237,226,0.025))",
@@ -757,9 +757,9 @@ function BWork() {
                 >
                   Plate {String(i + 1).padStart(2, "0")}
                 </div>
-                <div className="absolute right-5 top-5">
+                <div className="absolute right-5 top-5 max-w-[calc(100%-2.5rem)]">
                   <span
-                    className="inline-flex items-center rounded-full border px-3 py-1.5 text-[10px] uppercase tracking-[0.22em] backdrop-blur-md"
+                    className="inline-flex items-center rounded-full border px-3 py-1.5 text-right text-[10px] uppercase leading-relaxed tracking-[0.22em] backdrop-blur-md"
                     style={{
                       borderColor: "rgba(231,203,160,0.42)",
                       background: "rgba(11,11,13,0.48)",
@@ -771,12 +771,12 @@ function BWork() {
                 </div>
               </div>
 
-              <div className="p-6 md:p-8 flex min-h-[24rem] flex-col">
+              <div className="flex min-h-[24rem] min-w-0 flex-col p-6 md:p-8">
                 <div className="mb-6 flex flex-wrap gap-2">
                   {p.tags.map((tag: string) => (
                     <span
                       key={tag}
-                      className="rounded-full border px-3 py-1.5 text-[10px] uppercase tracking-[0.22em]"
+                      className="max-w-full rounded-full border px-3 py-1.5 text-[10px] uppercase tracking-[0.22em]"
                       style={{
                         borderColor: "rgba(244,237,226,0.12)",
                         background: "rgba(11,11,13,0.28)",
@@ -789,12 +789,12 @@ function BWork() {
                 </div>
 
                 <h3
-                  className="mb-4 text-3xl font-light leading-[1.08] tracking-[-0.01em] transition-colors group-hover:text-[var(--accent)]"
+                  className="mb-4 break-words text-3xl font-light leading-[1.08] tracking-[-0.01em] transition-colors group-hover:text-[var(--accent)]"
                   style={{ fontFamily: "'Fraunces', serif", color: CREAM, ["--accent" as any]: ACCENT }}
                 >
                   {p.title}
                 </h3>
-                <p className="mb-8 flex-grow text-base leading-relaxed" style={{ color: "rgba(244,237,226,0.68)" }}>
+                <p className="mb-8 flex-grow break-words text-base leading-relaxed" style={{ color: "rgba(244,237,226,0.68)" }}>
                   {p.summary}
                 </p>
 
@@ -816,7 +816,7 @@ function BWork() {
                     </span>
                   </summary>
                   <div
-                    className="mt-5 text-sm leading-relaxed"
+                    className="mt-5 break-words text-sm leading-relaxed"
                     style={{ color: "rgba(244,237,226,0.66)" }}
                   >
                     {p.description}
@@ -850,7 +850,7 @@ function BMethod() {
             "radial-gradient(60% 50% at 50% 0%, rgba(231,203,160,0.06), transparent 70%)",
         }}
       />
-      <div className="mx-auto max-w-7xl px-6 lg:px-12 relative">
+      <div className="mx-auto max-w-7xl px-6 md:px-8 lg:px-12 relative">
         <div className="text-[10px] uppercase tracking-[0.4em] mb-6 flex items-center gap-3" style={{ color: "rgba(244,237,226,0.5)" }}>
           <span className="font-mono" style={{ color: ACCENT }}>05</span>
           <span className="w-8 h-px" style={{ background: ACCENT }} />
@@ -904,7 +904,7 @@ function BMethod() {
 function BContact() {
   return (
     <section id="b-contact" className="relative py-32 md:py-44 overflow-hidden">
-      <div className="mx-auto max-w-7xl px-6 lg:px-12">
+      <div className="mx-auto max-w-7xl px-6 md:px-8 lg:px-12">
         <div className="text-[10px] uppercase tracking-[0.4em] mb-6 flex items-center gap-3" style={{ color: "rgba(244,237,226,0.5)" }}>
           <span className="font-mono" style={{ color: ACCENT }}>06</span>
           <span className="w-8 h-px" style={{ background: ACCENT }} />
@@ -925,41 +925,41 @@ function BContact() {
           <div className="md:col-span-7 space-y-3">
             <a
               href="mailto:hello@kimandersson.dev"
-              className="group flex items-center justify-between gap-6 py-6 border-t"
+              className="group flex min-w-0 items-center justify-between gap-6 py-6 border-t"
               style={{ borderColor: "rgba(244,237,226,0.12)" }}
             >
-              <div>
+              <div className="min-w-0">
                 <div className="text-[10px] uppercase tracking-[0.3em] mb-2" style={{ color: "rgba(244,237,226,0.5)" }}>
                   Email
                 </div>
                 <div
-                  className="text-2xl md:text-3xl font-light transition-colors"
+                  className="break-words text-2xl md:text-3xl font-light transition-colors"
                   style={{ fontFamily: "'Fraunces', serif", color: CREAM }}
                 >
                   kiminmunchen@gmail.com
                 </div>
               </div>
-              <ArrowUpRight className="w-6 h-6 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" style={{ color: ACCENT }} />
+              <ArrowUpRight className="h-6 w-6 shrink-0 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" style={{ color: ACCENT }} />
             </a>
             <a
               href="https://www.linkedin.com/in/kimandersson-marketing/"
               target="_blank"
               rel="noreferrer"
-              className="group flex items-center justify-between gap-6 py-6 border-t border-b"
+              className="group flex min-w-0 items-center justify-between gap-6 py-6 border-t border-b"
               style={{ borderColor: "rgba(244,237,226,0.12)" }}
             >
-              <div>
+              <div className="min-w-0">
                 <div className="text-[10px] uppercase tracking-[0.3em] mb-2" style={{ color: "rgba(244,237,226,0.5)" }}>
                   LinkedIn
                 </div>
                 <div
-                  className="text-2xl md:text-3xl font-light"
+                  className="break-words text-2xl md:text-3xl font-light"
                   style={{ fontFamily: "'Fraunces', serif", color: CREAM }}
                 >
                   /in/kimandersson-marketing/
                 </div>
               </div>
-              <ArrowUpRight className="w-6 h-6 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" style={{ color: ACCENT }} />
+              <ArrowUpRight className="h-6 w-6 shrink-0 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" style={{ color: ACCENT }} />
             </a>
 
             <p className="pt-6 max-w-md leading-relaxed" style={{ color: "rgba(244,237,226,0.65)" }}>

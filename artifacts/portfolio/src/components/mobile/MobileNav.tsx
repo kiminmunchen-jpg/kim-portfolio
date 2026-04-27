@@ -79,7 +79,7 @@ export default function MobileNav({ onMenuOpenChange, onNavigate }: MobileNavPro
             animate={{ y: 0 }}
             exit={{ y: -16 }}
             transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed inset-0 md:hidden pointer-events-auto"
+            className="fixed inset-0 xl:hidden pointer-events-auto"
             style={{ zIndex: 80, backgroundColor: INK, color: CREAM }}
           >
             <div className="flex h-full flex-col px-6 py-6">
@@ -120,7 +120,7 @@ export default function MobileNav({ onMenuOpenChange, onNavigate }: MobileNavPro
       </AnimatePresence>
 
       <header
-        className="fixed top-0 inset-x-0 md:hidden pointer-events-none"
+        className="fixed top-0 inset-x-0 xl:hidden pointer-events-none"
         style={{
           zIndex: 90,
           opacity: navVisible ? 1 : 0,

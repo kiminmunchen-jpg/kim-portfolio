@@ -29,7 +29,7 @@ export default function MobileHero() {
     <section
       id="b-intro"
       ref={ref}
-      className="relative flex min-h-[100dvh] items-end overflow-hidden pt-24 pb-8 md:hidden"
+      className="relative flex min-h-[100dvh] items-end overflow-hidden pt-24 pb-8 xl:hidden"
       onMouseMove={(e) => {
         const r = e.currentTarget.getBoundingClientRect();
         mx.set(((e.clientX - r.left) / r.width) * 100);

@@ -21,7 +21,7 @@ export default function MobileTicker({ items, visible }: MobileTickerProps) {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: "100%" }}
           transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
-          className="fixed inset-x-0 bottom-0 z-[58] border-t py-3 overflow-hidden md:hidden"
+          className="fixed inset-x-0 bottom-0 z-[58] border-t py-3 overflow-hidden xl:hidden"
           style={{
             borderColor: "rgba(244,237,226,0.1)",
             background: INK,
