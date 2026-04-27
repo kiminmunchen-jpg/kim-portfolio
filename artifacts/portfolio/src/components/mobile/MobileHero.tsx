@@ -61,6 +61,15 @@ export default function MobileHero() {
       />
       <div
         aria-hidden
+        className="absolute inset-0 pointer-events-none z-[1]"
+        style={{
+          background:
+            "radial-gradient(ellipse 52% 31% at 46% 24%, rgba(244,237,226,0.23) 0%, rgba(231,203,160,0.12) 35%, transparent 75%)",
+          mixBlendMode: "screen",
+        }}
+      />
+      <div
+        aria-hidden
         className="absolute inset-0 pointer-events-none z-[2]"
         style={{
           background:

@@ -30,7 +30,7 @@ export default function MobileTicker({ items, visible }: MobileTickerProps) {
           <motion.div
             className="flex w-max whitespace-nowrap will-change-transform"
             animate={{ x: ["0%", "-50%"] }}
-            transition={{ duration: 50, ease: "linear", repeat: Infinity }}
+            transition={{ duration: 74, ease: "linear", repeat: Infinity }}
           >
             {track.map((t, i) => (
               <span
