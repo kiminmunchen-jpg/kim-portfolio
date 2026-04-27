@@ -39,12 +39,18 @@ const sections = [
 ];
 
 const tickerItems = [
-  "Performance Marketing",
-  "Front-End Engineering",
-  "CRO · A/B Testing",
-  "SEO Architecture",
-  "Marketing Automation",
-  "Analytics · Product",
+  "Performance Marketing & Growth Systems",
+  "Automation & Workflow Engineering",
+  "Front-End Development",
+  "Data Analysis & Power BI",
+  "CRO & A/B Testing",
+  "SEO & Technical Architecture",
+  "Bidding Logic & Performance Optimization",
+  "CRM & Lifecycle Marketing",
+  "Product Ownership & Platform Thinking",
+  "UX & Funnel Optimization",
+  "KPI Systems & Decision Frameworks",
+  "Cross-functional Leadership",
   "B.Sc. Computer Science",
 ];
 
@@ -210,7 +216,7 @@ function BNav({ active }: { active: string }) {
           className="pointer-events-auto font-medium"
           style={{ color: CREAM, fontFamily: "'Instrument Serif', serif", textTransform: "none", fontSize: "1.15rem", letterSpacing: 0 }}
         >
-          K<span style={{ color: ACCENT }}>·</span>A
+          Kim Andersson
         </a>
         <nav className="hidden md:flex items-center gap-8 pointer-events-auto">
           {sections.map((s, i) => (
@@ -328,9 +334,9 @@ function BHero() {
             <RevealHeadline />
 
             <p className="mt-12 max-w-xl text-base md:text-lg leading-relaxed" style={{ color: "rgba(244,237,226,0.7)" }}>
-              A performance marketer with the mind of an engineer. I design,
-              measure and ship the kind of digital systems that quietly compound
-              — the ones a business actually feels six months later.
+              Performance marketer with an engineering mindset. I design, build 
+              and optimize digital growth systems — combining acquisition, 
+              retention and monetization into scalable, profitable outcomes.
             </p>
 
             <div className="mt-12 flex items-center gap-3">
@@ -347,7 +353,7 @@ function BHero() {
                 className="inline-flex items-center gap-2 rounded-full px-5 py-3 text-xs uppercase tracking-[0.25em] border transition-colors"
                 style={{ borderColor: "rgba(244,237,226,0.2)", color: CREAM }}
               >
-                Commission
+                Get in touch
               </a>
             </div>
           </div>
@@ -528,29 +534,30 @@ function BPortrait() {
           >
             Half growth operator,{" "}
             <span style={{ fontFamily: "'Instrument Serif', serif", fontStyle: "italic", color: ACCENT }}>
-              half practitioner.
+              half builder.
             </span>
           </h2>
           <div className="space-y-6 text-base md:text-lg leading-relaxed max-w-xl" style={{ color: "rgba(244,237,226,0.72)" }}>
             <p>
-              I started in code, fell into marketing, and never left the
-              intersection. The result is a hybrid skill set that finds leverage
-              where others see boundaries — between the brief and the build,
-              between the dashboard and the deploy.
+             I started in code, fell into marketing, and stayed at the intersection.
+              Since then, I’ve focused on building and optimizing digital growth systems — 
+              where strategy, execution and data meet.
             </p>
             <p>
-              Over a decade of work spans performance marketing, SEO, CRO,
-              automation, analytics, product thinking and front-end execution.
-              I'm equally comfortable framing a hypothesis, writing the SQL,
-              shipping the React, and reading the lift.
+              My experience spans performance marketing, SEO, CRO, automation, analytics 
+              and product thinking. I’m as comfortable defining the approach as I am 
+              implementing it — from dashboards and workflows to frontend changes and experimentation.
+            </p>
+            <p>I care about what happens after launch — building systems that continue to improve, 
+              not just campaigns that go live.
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-3 gap-6 max-w-xl">
+          <div className="mt-12 grid grid-cols-3 gap-5 max-w-xl">
             {[
               { k: "+180%", v: "Organic traffic" },
               { k: "+34%", v: "Conversion rate" },
-              { k: "10+", v: "Years shipping" },
+              { k: "8+", v: "Years Scaling Growth" },
             ].map((s) => (
               <div key={s.v}>
                 <div
@@ -645,7 +652,7 @@ function CraftRow({ group, index }: { group: any; index: number }) {
             className="overflow-hidden"
           >
             <div className="pb-10 pl-0 md:pl-[5.5rem] grid md:grid-cols-2 gap-8 max-w-4xl">
-              <p className="text-base leading-relaxed" style={{ color: "rgba(244,237,226,0.7)" }}>
+              <p className="whitespace-pre-line text-base leading-relaxed" style={{ color: "rgba(244,237,226,0.7)" }}>
                 {group.description}
               </p>
               <div className="flex flex-wrap gap-2">
@@ -816,7 +823,7 @@ function BWork() {
                     </span>
                   </summary>
                   <div
-                    className="mt-5 break-words text-sm leading-relaxed"
+                    className="mt-5 whitespace-pre-line break-words text-sm leading-relaxed"
                     style={{ color: "rgba(244,237,226,0.66)" }}
                   >
                     {p.description}
@@ -835,10 +842,10 @@ function BWork() {
 /* -------------------------------- Method --------------------------------- */
 function BMethod() {
   const steps = [
-    { k: "I.", t: "Understand", d: "Sit with the problem. Find the constraint that everyone else has politely walked around." },
-    { k: "II.", t: "Simplify", d: "Strip the experience to the act that actually creates value. Everything else is liability." },
-    { k: "III.", t: "Build", d: "Ship a system, not a screen. Composable, observable, and kind to whoever inherits it." },
-    { k: "IV.", t: "Measure", d: "Define the number before the launch. Read the lift honestly. Keep the wins, kill the rest." },
+    { k: "I.", t: "Understand", d: "Sit with the problem long enough to understand what actually blocks progress. Find the constraint others have worked around — that’s where the real opportunity is." },
+    { k: "II.", t: "Simplify", d: "Reduce the system to what actually creates value. Remove steps, decisions and complexity that don’t move the outcome forward." },
+    { k: "III.", t: "Build", d: "Build systems that scale — not one-off solutions. Composable, observable, and designed to keep working after they’re shipped." },
+    { k: "IV.", t: "Measure", d:"Define success before launch. Measure what matters, read the results honestly, and iterate based on outcomes — not assumptions." },
   ];
   return (
     <section id="b-method" className="relative py-32 md:py-44 overflow-hidden">
@@ -956,16 +963,17 @@ function BContact() {
                   className="break-words text-2xl md:text-3xl font-light"
                   style={{ fontFamily: "'Fraunces', serif", color: CREAM }}
                 >
-                  /in/kimandersson-marketing/
+                  Go to my Profile
                 </div>
               </div>
               <ArrowUpRight className="h-6 w-6 shrink-0 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" style={{ color: ACCENT }} />
             </a>
 
             <p className="pt-6 max-w-md leading-relaxed" style={{ color: "rgba(244,237,226,0.65)" }}>
-              For recruiters and hiring managers — happy to share a CV, walk
-              through case studies in detail, or jump on a short intro call.
-              Replies within 24 hours.
+              For teams looking to build and scale growth systems — happy to share 
+              more, walk through case studies, or discuss how I can contribute.
+            </p> <p className="pt-6 max-w-md leading-relaxed" style={{ color: "rgba(244,237,226,0.65)" }}>
+              Based in Munich. Available for roles.
             </p>
           </div>
 

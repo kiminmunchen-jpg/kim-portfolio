@@ -2,37 +2,56 @@ export const projects = [
   {
     id: "conversion-opt",
     title: "Checkout Flow Optimization",
-    summary: "Redesigned the multi-step checkout process to eliminate friction, resulting in a significant uplift in completed transactions.",
-    tags: ["A/B Testing", "CRO", "React", "Tailwind"],
+    summary: "Redesigned the checkout as a system — improving flow structure and reducing friction, resulting in a +34% conversion rate increase.",
+    tags: ["A/B Testing","CRO","Checkout Optimization","UX","Frontend","Experimentation"],
     impact: "+34% Conversion Rate",
-    description: "By identifying drop-off points through analytics and user session recordings, I proposed and developed a single-page checkout experience. The new flow was A/B tested against the legacy version over 4 weeks, yielding a 34% increase in successful transactions and a 12% increase in average order value. I led both the hypothesis generation and the front-end implementation.",
+    description: "By analyzing drop-off points across the checkout flow, I identified friction caused by structure rather than individual elements.\n\nI redesigned the flow as a system — simplifying steps, improving clarity and aligning the experience with user intent. The new version was validated through A/B testing over 4 weeks.\n\nThis resulted in a +34% increase in conversion rate and a +12% increase in average order value, showing that improving structure drives both conversion and revenue.",
     image: "/images/project-checkout.png"
   },
   {
     id: "marketing-auto",
     title: "B2B Lead Nurture Engine",
-    summary: "Architected a full-funnel marketing automation system that personalized content delivery based on user interaction.",
-    tags: ["Marketing Automation", "HubSpot", "API Integration", "Content Strategy"],
+    summary: "Built a full-funnel automation system connecting acquisition and CRM, increasing MQL velocity by 2.5x and reducing time to qualification by 60%.",
+    tags: ["Marketing Automation","CRM","Lead Nurturing","Segmentation","Workflow Automation","API Integration"],
     impact: "2.5x MQL Velocity",
-    description: "Built a sophisticated lead scoring and routing system. By integrating the marketing automation platform with custom front-end forms and the CRM, we could dynamically serve personalized content to returning visitors. This reduced the time from initial touchpoint to Marketing Qualified Lead by 60%.",
+    description: "The challenge wasn’t generating leads — it was converting them efficiently.\n\nI designed and implemented a full-funnel nurture system connecting acquisition, CRM and automated content delivery. This included segmentation, trigger-based workflows and integration between frontend forms and backend systems.\n\nThe result was a 2.5x increase in MQL velocity and a 60% reduction in time to qualification, turning lead generation into a scalable system instead of a manual process.",
     image: "/images/project-automation.png"
   },
   {
     id: "seo-platform",
     title: "Programmatic SEO Architecture",
-    summary: "Engineered a scalable programmatic SEO strategy for a high-traffic SaaS platform.",
-    tags: ["SEO", "Next.js", "Headless CMS", "Performance"],
+    summary: "Transformed SEO into a scalable growth system through programmatic architecture, resulting in +180% organic traffic growth.",
+    tags: ["Technical SEO","Programmatic SEO","Content Architecture","Automation","Core Web Vitals","Scalability"],
     impact: "+180% Organic Traffic",
-    description: "Transformed the company's approach to technical SEO by migrating to a modern headless architecture. I developed templates optimized for Core Web Vitals and created an automated pipeline for generating highly-targeted landing pages based on search intent, tripling organic search visibility within six months.",
+    description: "Organic growth was limited by manual content production.\n\nI designed a programmatic SEO system combining structured data, templated pages and automated content generation. This enabled scalable landing page creation aligned with search demand and Core Web Vitals requirements.\n\nWithin 6 months, this resulted in a +180% increase in organic traffic, transforming SEO from a content effort into a scalable growth channel.",
     image: "/images/project-seo.png"
   },
   {
     id: "reporting-dashboard",
     title: "Unified Analytics Dashboard",
-    summary: "Built an internal tool combining disparate marketing data sources into a single source of truth.",
-    tags: ["React", "Data Visualization", "ETL", "Product Design"],
+    summary: "Built a unified analytics system integrating multiple data sources, reducing reporting time by 62% and enabling faster decision-making.",
+    tags: ["Data Integration","Dashboards","Analytics","API Integration","Data Modeling","Decision Systems"],
     impact: "—62% Reporting Time",
-    description: "Marketing and sales teams were losing hours weekly compiling manual reports. I developed a custom React dashboard that pulled data via APIs from Google Analytics, Salesforce, and ad platforms into a unified interface. This self-service tool completely eliminated manual data wrangling.",
+    description: "Marketing decisions were slowed by fragmented data and manual reporting.\n\nI built a unified analytics system that integrated multiple data sources, including Google Analytics, CRM and performance channels, into a single interface. This included API integrations, data structuring and a frontend layer for accessibility.\n\nThe result was a 62% reduction in reporting time and faster, more consistent decision-making across teams.",
     image: "/images/project-dashboard.png"
+  },
+  {
+    id: "automated-bidding",
+    title: "Automated Bidding System",
+    summary: "Built an ROI-driven bidding system that turned underperforming markets into one of the most profitable acquisition channels.",
+    tags: ["Bidding Systems", "Performance Marketing", "ROI Optimization", "Automation", "CPC Strategy", "Scaling"],
+    impact: "Top Performing Channel",
+    description: "I built a custom bidding system based on ROI logic, market performance and CPC dynamics.\n\nStarting with underperforming markets, I tested and refined the model to identify profitable segments. The system was then scaled across channels, turning a low-priority market into one of the most profitable acquisition sources.\n\nThis shifted performance marketing from manual optimization to a scalable, automated growth engine.",
+    image: "/images/project-bidding.png"
+  },
+  {
+    id: "review-reputation",
+    title: "Review & Reputation Automation System",
+    summary: "Built an automated review system integrating Salesforce and Trustpilot, reducing manual workload by ~90% across 25+ markets.",
+    tags: ["Salesforce", "Workflow Automation", "API Integration", "Trustpilot", "CRM Systems", "Process Automation", "Customer Experience"],
+    impact: "–90% Manual Workload",
+    description: "Review handling across markets was a fully manual process — requiring teams to read, filter and respond to every submission individually.\n\nI designed and implemented an end-to-end automation system in Salesforce that ingests reviews from internal sources and Trustpilot, applies rule-based classification aligned with Omnibus regulations, and determines whether content should be published, flagged or escalated.\n\nThe system automatically generates tickets for language teams, enables responses directly within Salesforce, and publishes them to Trustpilot via integration — creating a seamless workflow from intake to external response.\n\nNegative feedback is detected and handled through predefined response flows, while edge cases are routed to the appropriate teams.\n\nThis transformed review handling into a scalable system, reducing manual workload from several hours per day to approximately one hour per week across 25+ markets and 15 languages.",
+    image: "/images/project-review.png"
   }
+
 ];

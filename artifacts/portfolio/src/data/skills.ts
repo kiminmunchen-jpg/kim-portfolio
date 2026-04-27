@@ -1,28 +1,28 @@
 export const skillsData = [
   {
-    category: "Front-End Engineering",
-    description: "React, TypeScript, Tailwind, motion design and a stubborn obsession with Core Web Vitals. Code reviews welcome.",
-    skills: ["React & Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Performance", "Accessibility"]
+    category: "Growth Systems & Architecture",
+    description: " Growth doesn’t come from isolated channels. I design how acquisition, conversion, retention and data connect — building systems that scale and compound over time.\n\nThe goal isn’t more activity. It’s better structure.", 
+    skills: ["Growth Systems","Funnel Architecture","LTV Thinking","Monetization","Retention Strategy"]
   },
   {
-    category: "Performance Marketing",
-    description: "Paid acquisition that respects the LTV curve. Channel architecture, creative testing, and unit-economics-first decisions.",
-    skills: ["Paid Search", "Paid Social", "Channel Strategy", "Creative Testing", "Unit Economics"]
+    category: "Performance Marketing & Bidding",
+    description: "Paid acquisition only works when it’s aligned with the system behind it. I focus on channel structure, creative testing and bidding logic driven by unit economics — not just traffic.\n\nSustainable growth comes from control, not spend.",
+    skills: ["Paid Search","Paid Social","Bidding Logic","ROI Optimization","Channel Strategy","Creative Testing"]
   },
   {
     category: "SEO · CRO · Experimentation",
-    description: "Programmatic SEO at scale, A/B and multivariate testing with real statistical rigor, and a portfolio of well-killed losers.",
-    skills: ["Technical SEO", "Programmatic SEO", "A/B Testing", "Multivariate", "CRO", "Statistical Significance"]
+    description: "Growth compounds when traffic and conversion are treated as one system. I combine SEO, experimentation and CRO to continuously improve how users arrive, behave and convert.\n\nNot every test wins — but every test moves the system forward.",
+    skills: ["Technical SEO","Programmatic SEO","A/B Testing","Multivariate Testing","CRO","Statistical Significance", "Front End Engineering"]
   },
   {
     category: "Automation · Systems",
-    description: "Workflows that compound. CRM, marketing automation, internal tools and the integrations that quietly remove a job from the team.",
-    skills: ["HubSpot", "Marketo", "Zapier / Make", "Custom Webhooks", "Internal Tooling"]
+    description: "The best work is the work you don’t have to repeat. I build workflows, integrations and internal tools that remove manual effort and turn processes into systems that run on their own.\n\nIf it repeats, it should probably be automated.",
+    skills: ["Workflow Automation","CRM Systems","Zapier / Make","Webhooks","Internal Tools","System Design", "Salesforce"]
   },
   {
     category: "Analytics · Product",
-    description: "GA4, product analytics, SQL on the warehouse, and dashboards people actually open. Measurement as a habit, not a phase.",
-    skills: ["GA4", "GTM", "SQL", "Product Analytics", "Dashboards", "Attribution"]
+    description: "Decisions should come from systems, not guesswork. I build dashboards, tracking and data models that make performance visible and actionable across teams.\n\nMeasurement isn’t a phase — it’s part of the product.",
+    skills: ["GA4","GTM","SQL","Product Analytics","Dashboards","Attribution", "Power-Bi"]
   }
 ];
 

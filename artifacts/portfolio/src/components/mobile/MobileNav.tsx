@@ -141,7 +141,7 @@ export default function MobileNav({ onMenuOpenChange, onNavigate }: MobileNavPro
               letterSpacing: 0,
             }}
           >
-            K<span style={{ color: ACCENT }}>&middot;</span>A
+            Kim Andersson
           </a>
           <button
             type="button"
