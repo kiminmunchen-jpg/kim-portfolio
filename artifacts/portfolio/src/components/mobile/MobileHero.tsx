@@ -92,7 +92,7 @@ export default function MobileHero() {
             <MobileHeadline />
 
             <p className="mt-12 max-w-[20.5rem] text-base leading-relaxed" style={{ color: "rgba(244,237,226,0.7)" }}>
-             PPerformance marketer with an engineering mindset. I design, build and optimize digital growth systems — combining acquisition, retention and monetization into scalable, profitable outcomes.
+             Performance marketer with an engineering mindset. I design, build and optimize digital growth systems — combining acquisition, retention and monetization into scalable, profitable outcomes.
             </p>
 
             <div className="mt-6 flex w-full max-w-[20.5rem] flex-col items-stretch gap-3">
@@ -113,7 +113,7 @@ export default function MobileHero() {
                   ["--commission-bg" as any]: "rgba(231,203,160,0.08)",
                 } as React.CSSProperties}
               >
-                Getr in touch
+                Get in touch
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
             </div>

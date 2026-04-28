@@ -910,8 +910,8 @@ function BMethod() {
 /* -------------------------------- Contact -------------------------------- */
 function BContact() {
   return (
-    <section id="b-contact" className="relative py-32 md:py-44 overflow-hidden">
-      <div className="mx-auto max-w-7xl px-6 md:px-8 lg:px-12">
+    <section id="b-contact" className="relative py-32 md:py-44 overflow-hidden overflow-x-clip">
+      <div className="mx-auto max-w-7xl px-7 md:px-8 lg:px-12">
         <div className="text-[10px] uppercase tracking-[0.4em] mb-6 flex items-center gap-3" style={{ color: "rgba(244,237,226,0.5)" }}>
           <span className="font-mono" style={{ color: ACCENT }}>06</span>
           <span className="w-8 h-px" style={{ background: ACCENT }} />
@@ -919,7 +919,7 @@ function BContact() {
         </div>
 
         <h2
-          className="font-light text-5xl md:text-8xl leading-[0.95] tracking-[-0.03em] mb-16 max-w-5xl"
+          className="font-light text-5xl md:text-8xl leading-[0.95] tracking-[-0.03em] mb-16 max-w-full md:max-w-5xl break-words [overflow-wrap:anywhere] md:[overflow-wrap:normal]"
           style={{ fontFamily: "'Fraunces', serif" }}
         >
           Have a number you'd{" "}
@@ -928,19 +928,19 @@ function BContact() {
           </span>
         </h2>
 
-        <div className="grid md:grid-cols-12 gap-10 items-start">
-          <div className="md:col-span-7 space-y-3">
+        <div className="grid max-w-full min-w-0 md:grid-cols-12 gap-10 items-start overflow-x-clip md:overflow-x-visible">
+          <div className="min-w-0 max-w-full md:col-span-7 space-y-3">
             <a
               href="mailto:hello@kimandersson.dev"
-              className="group flex min-w-0 items-center justify-between gap-6 py-6 border-t"
+              className="group flex w-full min-w-0 max-w-full items-center justify-between gap-4 md:gap-6 overflow-hidden md:overflow-visible py-6 border-t"
               style={{ borderColor: "rgba(244,237,226,0.12)" }}
             >
-              <div className="min-w-0">
+              <div className="min-w-0 max-w-full flex-1">
                 <div className="text-[10px] uppercase tracking-[0.3em] mb-2" style={{ color: "rgba(244,237,226,0.5)" }}>
                   Email
                 </div>
                 <div
-                  className="break-words text-2xl md:text-3xl font-light transition-colors"
+                  className="break-words [overflow-wrap:anywhere] md:[overflow-wrap:break-word] text-2xl md:text-3xl font-light transition-colors"
                   style={{ fontFamily: "'Fraunces', serif", color: CREAM }}
                 >
                   kiminmunchen@gmail.com
@@ -952,15 +952,15 @@ function BContact() {
               href="https://www.linkedin.com/in/kimandersson-marketing/"
               target="_blank"
               rel="noreferrer"
-              className="group flex min-w-0 items-center justify-between gap-6 py-6 border-t border-b"
+              className="group flex w-full min-w-0 max-w-full items-center justify-between gap-4 md:gap-6 overflow-hidden md:overflow-visible py-6 border-t border-b"
               style={{ borderColor: "rgba(244,237,226,0.12)" }}
             >
-              <div className="min-w-0">
+              <div className="min-w-0 max-w-full flex-1">
                 <div className="text-[10px] uppercase tracking-[0.3em] mb-2" style={{ color: "rgba(244,237,226,0.5)" }}>
                   LinkedIn
                 </div>
                 <div
-                  className="break-words text-2xl md:text-3xl font-light"
+                  className="break-words [overflow-wrap:anywhere] md:[overflow-wrap:break-word] text-2xl md:text-3xl font-light"
                   style={{ fontFamily: "'Fraunces', serif", color: CREAM }}
                 >
                   Go to my Profile
@@ -969,17 +969,17 @@ function BContact() {
               <ArrowUpRight className="h-6 w-6 shrink-0 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" style={{ color: ACCENT }} />
             </a>
 
-            <p className="pt-6 max-w-md leading-relaxed" style={{ color: "rgba(244,237,226,0.65)" }}>
+            <p className="pt-6 max-w-full md:max-w-md leading-relaxed [overflow-wrap:anywhere] md:[overflow-wrap:normal]" style={{ color: "rgba(244,237,226,0.65)" }}>
               For teams looking to build and scale growth systems — happy to share 
               more, walk through case studies, or discuss how I can contribute.
-            </p> <p className="pt-6 max-w-md leading-relaxed" style={{ color: "rgba(244,237,226,0.65)" }}>
+            </p> <p className="pt-6 max-w-full md:max-w-md leading-relaxed [overflow-wrap:anywhere] md:[overflow-wrap:normal]" style={{ color: "rgba(244,237,226,0.65)" }}>
               Based in Munich. Available for roles.
             </p>
           </div>
 
-          <div className="md:col-span-5 relative">
+          <div className="relative min-w-0 max-w-full md:col-span-5">
             <div
-              className="relative aspect-square rounded-full overflow-hidden mx-auto max-w-[420px]"
+              className="relative aspect-square w-full rounded-full overflow-hidden mx-auto max-w-[420px]"
               style={{
                 background: `radial-gradient(closest-side, rgba(231,203,160,0.18), transparent 75%)`,
               }}
