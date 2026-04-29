@@ -722,8 +722,8 @@ function BWork() {
                   <img
                     src={p.image}
                     alt={p.title}
-                    className="h-full w-full object-cover opacity-70 transition duration-700 ease-out group-hover:scale-[1.04] group-hover:opacity-82"
-                    style={{ filter: "contrast(0.82) saturate(0.72) brightness(0.78)" }}
+                    className="h-full w-full object-cover opacity-82 transition duration-700 ease-out group-hover:scale-[1.04] group-hover:opacity-90"
+                    style={{ filter: "contrast(0.92) saturate(0.82) brightness(0.88)" }}
                   />
                 ) : (
                   <div
@@ -738,13 +738,13 @@ function BWork() {
                   className="absolute inset-0"
                   style={{
                     background:
-                      "linear-gradient(180deg, rgba(11,11,13,0.42) 0%, rgba(11,11,13,0.10) 34%, rgba(11,11,13,0.74) 100%)",
+                      "linear-gradient(180deg, rgba(11,11,13,0.34) 0%, rgba(11,11,13,0.06) 34%, rgba(11,11,13,0.62) 100%)",
                   }}
                 />
                 <div
                   className="absolute inset-0"
                   style={{
-                    background: "rgba(231,203,160,0.08)",
+                    background: "rgba(231,203,160,0.06)",
                     mixBlendMode: "soft-light",
                   }}
                 />
@@ -752,7 +752,7 @@ function BWork() {
                   className="absolute inset-x-0 top-0 h-24"
                   style={{
                     background:
-                      "linear-gradient(180deg, rgba(11,11,13,0.72) 0%, rgba(11,11,13,0.30) 48%, transparent 100%)",
+                      "linear-gradient(180deg, rgba(11,11,13,0.62) 0%, rgba(11,11,13,0.22) 48%, transparent 100%)",
                   }}
                 />
                 <div

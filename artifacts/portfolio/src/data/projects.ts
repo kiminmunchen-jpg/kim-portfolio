@@ -6,7 +6,7 @@ export const projects = [
     tags: ["A/B Testing","CRO","Checkout Optimization","UX","Frontend","Experimentation"],
     impact: "+34% Conversion Rate",
     description: "By analyzing drop-off points across the checkout flow, I identified friction caused by structure rather than individual elements.\n\nI redesigned the flow as a system — simplifying steps, improving clarity and aligning the experience with user intent. The new version was validated through A/B testing over 4 weeks.\n\nThis resulted in a +34% increase in conversion rate and a +12% increase in average order value, showing that improving structure drives both conversion and revenue.",
-    image: "/images/project-checkout.png"
+    image: "/images/checkout_flow_optimization.svg"
   },
   {
     id: "marketing-auto",
@@ -15,7 +15,7 @@ export const projects = [
     tags: ["Marketing Automation","CRM","Lead Nurturing","Segmentation","Workflow Automation","API Integration"],
     impact: "2.5x MQL Velocity",
     description: "The challenge wasn’t generating leads — it was converting them efficiently.\n\nI designed and implemented a full-funnel nurture system connecting acquisition, CRM and automated content delivery. This included segmentation, trigger-based workflows and integration between frontend forms and backend systems.\n\nThe result was a 2.5x increase in MQL velocity and a 60% reduction in time to qualification, turning lead generation into a scalable system instead of a manual process.",
-    image: "/images/project-automation.png"
+    image: "/images/b2b_lead_nurture_engine.svg"
   },
   {
     id: "seo-platform",
@@ -24,7 +24,7 @@ export const projects = [
     tags: ["Technical SEO","Programmatic SEO","Content Architecture","Automation","Core Web Vitals","Scalability"],
     impact: "+180% Organic Traffic",
     description: "Organic growth was limited by manual content production.\n\nI designed a programmatic SEO system combining structured data, templated pages and automated content generation. This enabled scalable landing page creation aligned with search demand and Core Web Vitals requirements.\n\nWithin 6 months, this resulted in a +180% increase in organic traffic, transforming SEO from a content effort into a scalable growth channel.",
-    image: "/images/project-seo.png"
+    image: "/images/programmatic_seo_architecture.svg"
   },
   {
     id: "reporting-dashboard",
@@ -33,7 +33,7 @@ export const projects = [
     tags: ["Data Integration","Dashboards","Analytics","API Integration","Data Modeling","Decision Systems"],
     impact: "—62% Reporting Time",
     description: "Marketing decisions were slowed by fragmented data and manual reporting.\n\nI built a unified analytics system that integrated multiple data sources, including Google Analytics, CRM and performance channels, into a single interface. This included API integrations, data structuring and a frontend layer for accessibility.\n\nThe result was a 62% reduction in reporting time and faster, more consistent decision-making across teams.",
-    image: "/images/project-dashboard.png"
+    image: "/images/unified_analytics_dashboard.svg"
   },
   {
     id: "automated-bidding",
@@ -42,7 +42,7 @@ export const projects = [
     tags: ["Bidding Systems", "Performance Marketing", "ROI Optimization", "Automation", "CPC Strategy", "Scaling"],
     impact: "Top Performing Channel",
     description: "I built a custom bidding system based on ROI logic, market performance and CPC dynamics.\n\nStarting with underperforming markets, I tested and refined the model to identify profitable segments. The system was then scaled across channels, turning a low-priority market into one of the most profitable acquisition sources.\n\nThis shifted performance marketing from manual optimization to a scalable, automated growth engine.",
-    image: "/images/project-bidding.png"
+    image: "/images/automated_bidding_system.svg"
   },
   {
     id: "review-reputation",
@@ -51,7 +51,7 @@ export const projects = [
     tags: ["Salesforce", "Workflow Automation", "API Integration", "Trustpilot", "CRM Systems", "Process Automation", "Customer Experience"],
     impact: "–90% Manual Workload",
     description: "Review handling across markets was a fully manual process — requiring teams to read, filter and respond to every submission individually.\n\nI designed and implemented an end-to-end automation system in Salesforce that ingests reviews from internal sources and Trustpilot, applies rule-based classification aligned with Omnibus regulations, and determines whether content should be published, flagged or escalated.\n\nThe system automatically generates tickets for language teams, enables responses directly within Salesforce, and publishes them to Trustpilot via integration — creating a seamless workflow from intake to external response.\n\nNegative feedback is detected and handled through predefined response flows, while edge cases are routed to the appropriate teams.\n\nThis transformed review handling into a scalable system, reducing manual workload from several hours per day to approximately one hour per week across 25+ markets and 15 languages.",
-    image: "/images/project-review.png"
+    image: "/images/review_reputation_automation.svg"
   }
 
 ];
