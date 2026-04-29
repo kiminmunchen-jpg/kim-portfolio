@@ -722,8 +722,7 @@ function BWork() {
                   <img
                     src={p.image}
                     alt={p.title}
-                    className="h-full w-full object-cover opacity-82 transition duration-700 ease-out group-hover:scale-[1.04] group-hover:opacity-90"
-                    style={{ filter: "contrast(0.92) saturate(0.82) brightness(0.88)" }}
+                    className="h-full w-full object-cover opacity-[0.88] transition duration-700 ease-out [filter:contrast(0.98)_saturate(0.9)_brightness(0.98)] group-hover:scale-[1.04] group-hover:opacity-[0.93] md:opacity-[0.82] md:[filter:contrast(0.92)_saturate(0.82)_brightness(0.88)] md:group-hover:opacity-[0.90]"
                   />
                 ) : (
                   <div
@@ -735,10 +734,10 @@ function BWork() {
                   />
                 )}
                 <div
-                  className="absolute inset-0"
+                  className="absolute inset-0 [--project-overlay-bottom:0.50] [--project-overlay-mid:0.03] [--project-overlay-top:0.26] md:[--project-overlay-bottom:0.62] md:[--project-overlay-mid:0.06] md:[--project-overlay-top:0.34]"
                   style={{
                     background:
-                      "linear-gradient(180deg, rgba(11,11,13,0.34) 0%, rgba(11,11,13,0.06) 34%, rgba(11,11,13,0.62) 100%)",
+                      "linear-gradient(180deg, rgba(11,11,13,var(--project-overlay-top)) 0%, rgba(11,11,13,var(--project-overlay-mid)) 34%, rgba(11,11,13,var(--project-overlay-bottom)) 100%)",
                   }}
                 />
                 <div
@@ -749,10 +748,10 @@ function BWork() {
                   }}
                 />
                 <div
-                  className="absolute inset-x-0 top-0 h-24"
+                  className="absolute inset-x-0 top-0 h-24 [--project-top-fade-end:0.16] [--project-top-fade-start:0.48] md:[--project-top-fade-end:0.22] md:[--project-top-fade-start:0.62]"
                   style={{
                     background:
-                      "linear-gradient(180deg, rgba(11,11,13,0.62) 0%, rgba(11,11,13,0.22) 48%, transparent 100%)",
+                      "linear-gradient(180deg, rgba(11,11,13,var(--project-top-fade-start)) 0%, rgba(11,11,13,var(--project-top-fade-end)) 48%, transparent 100%)",
                   }}
                 />
                 <div
