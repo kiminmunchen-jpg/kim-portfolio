@@ -56,10 +56,10 @@ export const projects = [
   {
     id: "kitchen-math",
     title: "Kitchen Math",
-    summary: "Built a lightweight product estimating calories and protein from real-world meals — combining structured input, AI parsing, and trend-based feedback into a simple system.",
+    summary: "Built a system for estimating calories and protein from real-world meals — combining structured input, AI parsing, and trend-based feedback into a simple daily workflow.",
     tags: ["Product", "API", "UX", "PWA", "Full Stack"],
     impact: "INDIE PRODUCT",
-    description: "Built a lightweight product estimating calories and protein from real-world meals — combining structured input, AI parsing, and trend-based feedback into a simple system.\n\nDesigned and shipped end-to-end — UX, logic, data layer, and deployment.\n\nLive product with active users — continuously iterating on accuracy and UX.",
+    description: "Kitchen Math started as a practical way to remove guesswork from everyday meal tracking. Instead of forcing users into rigid food database structures, the product supports real-world input through structured fields, natural-language descriptions, and photo-assisted estimation.\n\nThe experience is designed for fast daily use — tracking calorie and protein targets, visualizing progress, and improving accuracy over time through feedback loops.\n\nDesigned and shipped end-to-end — UX, logic, data layer, authentication, deployment, and continuous iteration.",
     image: "/images/kitchen_math_portfolio_card.svg",
     liveUrl: "https://anderssons-kitchen-math-xnak.vercel.app/"
   }
