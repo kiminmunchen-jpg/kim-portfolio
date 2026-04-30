@@ -52,6 +52,16 @@ export const projects = [
     impact: "–90% Manual Workload",
     description: "Review handling across markets was a fully manual process — requiring teams to read, filter and respond to every submission individually.\n\nI designed and implemented an end-to-end automation system in Salesforce that ingests reviews from internal sources and Trustpilot, applies rule-based classification aligned with Omnibus regulations, and determines whether content should be published, flagged or escalated.\n\nThe system automatically generates tickets for language teams, enables responses directly within Salesforce, and publishes them to Trustpilot via integration — creating a seamless workflow from intake to external response.\n\nNegative feedback is detected and handled through predefined response flows, while edge cases are routed to the appropriate teams.\n\nThis transformed review handling into a scalable system, reducing manual workload from several hours per day to approximately one hour per week across 25+ markets and 15 languages.",
     image: "/images/review_reputation_automation.svg"
+  },
+  {
+    id: "kitchen-math",
+    title: "Kitchen Math",
+    summary: "Built a lightweight product estimating calories and protein from real-world meals — combining structured input, AI parsing, and trend-based feedback into a simple system.",
+    tags: ["Product", "API", "UX", "PWA", "Full Stack"],
+    impact: "INDIE PRODUCT",
+    description: "Built a lightweight product estimating calories and protein from real-world meals — combining structured input, AI parsing, and trend-based feedback into a simple system.\n\nDesigned and shipped end-to-end — UX, logic, data layer, and deployment.\n\nLive product with active users — continuously iterating on accuracy and UX.",
+    image: "/images/kitchen_math_portfolio_card.svg",
+    liveUrl: "https://anderssons-kitchen-math-xnak.vercel.app/"
   }
 
 ];

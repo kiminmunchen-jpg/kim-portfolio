@@ -827,6 +827,22 @@ function BWork() {
                   >
                     {p.description}
                   </div>
+                  {"liveUrl" in p && p.liveUrl && (
+                    <div
+                      className="mt-5 border-t pt-5"
+                      style={{ borderColor: "rgba(244,237,226,0.11)" }}
+                    >
+                      <a
+                        href={p.liveUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-2 text-xs tracking-[0.24em] transition-colors hover:text-[var(--accent)]"
+                        style={{ color: ACCENT, ["--accent" as any]: CREAM }}
+                      >
+                        View live version ↗
+                      </a>
+                    </div>
+                  )}
                 </details>
               </div>
             </motion.article>
