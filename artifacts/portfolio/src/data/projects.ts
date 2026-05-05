@@ -10,6 +10,16 @@ export const projects = [
     liveUrl: "https://performance-tracker-performance-pulse-6v3fbi2xo.vercel.app/"
   },
   {
+    id: "rival",
+    title: "Rival",
+    summary: "Built a competitive intelligence system that tracks competitor ads, rankings, and landing pages — using AI to interpret what changed and what it means for the next campaign decision.",
+    tags: ["COMPETITIVE INTELLIGENCE", "SEO", "AI INSIGHTS", "DATA INGESTION", "FULL STACK"],
+    impact: "COMPETITIVE INTELLIGENCE",
+    description: "Tracking competitors is fragmented by default — ad copy in one place, rankings in another, landing pages checked manually. Rival was built to unify those signals into a single system that surfaces what changed and why it matters.\n\nThe platform monitors three core areas: competitor ads, keyword rankings, and landing pages. Rival Ads tracks messaging shifts across markets, showing new ads, headline changes, and emerging positioning patterns. Rival Rank identifies where competitors outperform you and surfaces gap opportunities. Rival Watch detects landing page changes, highlighting pricing updates, messaging shifts, and structural changes with before/after comparisons.\n\nThe system is built around change detection rather than static reporting. Instead of showing snapshots, it highlights movement — what competitors are testing, where they are gaining, and where you are exposed.\n\nA unified data layer allows manual input, scraped data, or API integrations to feed into the same structure. This keeps comparisons, insights, and AI interpretation consistent regardless of source.\n\nAI acts as an interpretation layer, turning detected changes into actionable insight — identifying which competitor is most active, what strategies are emerging, and what response should be considered next.\n\nDesigned and built end-to-end — data ingestion, change detection logic, UI, and AI interpretation layer.\n\nLive system with a demo environment — full AI analysis available for logged-in users.",
+    image: "/images/Rival_portfolio.png",
+    liveUrl: "https://rival-competitive-intelligence-riva.vercel.app/"
+  },
+  {
     id: "conversion-opt",
     title: "Checkout Flow Optimization",
     summary: "Redesigned the checkout as a system — improving flow structure and reducing friction, resulting in a +34% conversion rate increase.",
