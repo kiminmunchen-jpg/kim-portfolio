@@ -7,7 +7,7 @@ export const projects = [
     impact: "AI-ASSISTED DIAGNOSTICS",
     description: "Performance marketing dashboards show numbers. They rarely tell you what’s wrong or what to do.\n\nPerformance Pulse was built to close that gap — diagnosing campaign portfolios the way a senior analyst would, not just displaying them.\n\nThe Pulse Score (0–100) is transparent by design. It starts at 50 and adjusts based on explicit KPI thresholds: strong CVR, ROAS above 2×, positive profit margin, and efficient CPC add points. Negative profit, sub-1× ROAS, poor CVR, and inefficient spend subtract. The result is clamped and labelled — Strong, Good, Warning, Critical.\n\nThe foundation is a normalised data layer. Any source — CSV, Excel, paid platforms, or APIs — feeds into the same schema. This means KPI calculations, scoring logic, and AI insight generation work identically regardless of origin. Adding a new connector only requires mapping — everything else is already in place.\n\nThe AI output is structured as a decision framework: alerts, diagnosis, prioritised actions, suggested A/B tests, and risks to watch. Two modes — Manager and Specialist — adjust the depth and tone for different audiences.\n\nDesigned and built end-to-end — data architecture, scoring engine, dashboard, and AI integration.\n\nLive system with a demo environment — full AI analysis available for logged-in users.",
     image: "/images/Performance_Pulse.png",
-    liveUrl: "https://performance-tracker-performance-pulse-6v3fbi2xo.vercel.app/"
+    liveUrl: "https://performance-tracker-performance-pul.vercel.app/"
   },
   {
     id: "rival",
